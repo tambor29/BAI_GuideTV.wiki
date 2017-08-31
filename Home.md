@@ -1,5 +1,5 @@
 
-# Witamy w Wiki naszej aplikacji BAI_GuideTV!
+# Witamy w Wiki naszej aplikacji GuideTV!
 
 SPIS TREŚCI:
 * [O aplikacji](https://github.com/tambor29/BAI_GuideTV/wiki/1.-GuideTV)
